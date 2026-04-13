@@ -1,0 +1,28 @@
+.card {
+  background: #fff;
+  padding: 18px;
+  border-radius: 12px;
+  width: 220px;
+  text-align: center;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.06);
+}
+
+.foto {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  object-fit: cover;
+  display: block;
+  margin: 0 auto 12px;
+}
+
+.nome {
+  font-size: 1.05rem;
+  color: #2c3e50;
+  margin-bottom: 6px;
+}
+
+.cargo {
+  color: #7f8c8d;
+  font-size: 0.95rem;
+}
